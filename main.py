@@ -12,7 +12,7 @@ def draw_hud(surface, font, score, status):
         msg = font.render("ΝΙΚΗΣΕΣ! Πατα R για επανεκκινηση", True, (120, 240, 140))
         surface.blit(msg, (WIDTH // 2 - msg.get_width() // 2, HEIGHT // 2))
     elif status == "lose":
-        msg = font.render("ΗΤΤΗΣΕΣ! Πατα R για επανεκκινηση", True, (255, 120, 120))
+        msg = font.render("ΕΧΑΣΕΣ! Πατα R για επανεκκινηση", True, (255, 120, 120))
         surface.blit(msg, (WIDTH // 2 - msg.get_width() // 2, HEIGHT // 2))
 
 
